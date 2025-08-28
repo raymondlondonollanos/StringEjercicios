@@ -66,5 +66,15 @@ int main()
 		std::cout << "\nBienvenido, inicio de sesion.";
 	}
 
+	claveTemp.clear();
+
+	if (claveTemp.empty()) {
+		std::cout << "\ntrue";
+	}
+
+	std::cout << claveTemp;
+
+	std::cout << "\nmostrando primer caracter " << claveTemp[0];
+
 	return 0;
 }
