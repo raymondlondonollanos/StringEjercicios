@@ -36,8 +36,35 @@ int main()
 	std::cin.get();
 	std::system("cls");
 
+	std::string use{ "rambito51513" };
 
+	std::string clave{ "1234" };
 
+	std::string useTemp{};
+	std::cout << "Ingresa tu usuario: ";
+	std::cin >> useTemp;
+
+	std::cout << "Presiona ENTER para limpiar...";
+	std::cin.get();
+	std::system("cls");
+	
+
+	std::string claveTemp{};
+	std::cout << "Ingresa la clave: ";
+	std::cin >> claveTemp;
+
+	std::cout << "Presiona ENTER para limpiar...";
+	std::cin.get();
+	std::system("cls");
+
+	if (use != useTemp || clave != claveTemp)
+	{
+		std::cout << "\nLogin o contrasena incorrecta, intenta de nuevo. ";
+	}
+	else
+	{
+		std::cout << "\nBienvenido, inicio de sesion.";
+	}
 
 	return 0;
 }
